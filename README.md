@@ -1,1 +1,1 @@
-# PUC-projeto-conclus-o-curso
+# PUC - Projeto de conclusão de curso
